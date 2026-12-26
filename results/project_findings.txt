@@ -1,0 +1,42 @@
+
+PROJECT RESULTS
+==================================================
+
+Total users: 943
+Total rated movies: 1,682
+Total cleaned ratings: 100,000
+
+Average rating: 3.53
+Matrix sparsity: 93.70%
+
+Optimal SVD components: 10
+
+Explained variance:
+14.03%
+
+Dimensionality reduction:
+99.39%
+
+User-mean baseline RMSE:
+1.0464
+
+Two-component SVD RMSE:
+0.9985
+
+Optimized SVD RMSE:
+0.9858
+
+Optimized SVD MAE:
+0.7804
+
+RMSE improvement over two-component SVD:
+1.27%
+
+Precision@10:
+0.1254
+
+Recall@10:
+0.1486
+
+Hit Rate@10:
+0.5960
